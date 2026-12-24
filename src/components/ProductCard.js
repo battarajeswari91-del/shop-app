@@ -22,7 +22,7 @@ function ProductCard(item) {
                 <h3>{item.name}</h3>
                 <p className="price"> price: ${item.price.toFixed(2)}</p>
                 <p>{item.description}</p>
-                <div className="card-actions">
+                <div className="product-actions">
                     <Button type="button" text="Add to Cart" className="add-to-cart-btn" onClick={handleAddToCart} />
                     <Button type="button" text="Add to Wishlist" className="wishlist-btn" onClick={handleAddToWishlist} />
                 </div>

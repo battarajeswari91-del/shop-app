@@ -12,12 +12,11 @@ function Header() {
 
             {/* Logo */}
             <div className="logo">
-                <Link to="/">MyShop</Link>
+                <Link to="/ProductList">MyShop</Link>
             </div>
 
-            {/* Navigation */}
             <nav>
-                <Link to="/">Home</Link>
+                <Link to="/ProductList">Home</Link>
 
 
                 <button

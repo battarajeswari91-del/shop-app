@@ -7,6 +7,7 @@ import CartPage from "../pages/CartPage";
 import WishlistPage from "../pages/WishListPage";
 import { useSelector } from "react-redux";
 import CheckoutPage from "../pages/CheckoutPage";
+import Loginpage from "../pages/Loginpage";
 function AppRouter() {
     const cart = useSelector((state) => state.cart.items);
     const wishlist = useSelector((state) => state.wishlist.items);
@@ -26,7 +27,7 @@ function AppRouter() {
             <Header />
             <main className="main-content">
                 <Routes>
-                    <Route path="/" element={<ProductList />} />
+                    <Route path="/login" element={<Loginpage />} />
                     <Route path="/productList" element={<ProductList />} />
                     <Route path="/cart" element={<CartPage />} />
                     <Route path="/wishlist" element={<WishlistPage />} />

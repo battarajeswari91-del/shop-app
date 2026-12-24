@@ -30,7 +30,6 @@ function WishlistPage() {
                                     <div className="wishlist-actions">
                                         <Button onClick={() => {
                                                 handleAddToCart(products);
-                                            alert("Item added to cart");
                                         }}>Add to Cart</Button>
                                             <Button className="remove-btn" onClick={() => dispatch(removeFromWishlist(products.id))}>Remove</Button>
                                     </div>

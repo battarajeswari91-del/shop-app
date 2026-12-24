@@ -1,7 +1,7 @@
 function Footer() {
     return (
         <div className="Footer">
-            <h3>Footer</h3>
+            <h3>MyShop@2026</h3>
         </div>
     )
 }
